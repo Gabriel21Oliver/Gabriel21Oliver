@@ -1,42 +1,85 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=67cb57&height=120&section=header"/>
-
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=67cb57&size=35&center=true&vCenter=true&width=1000&lines=Hello,+my+name+is+Gabriel+Oliveira;I'm+a+information+systems+;I’m+a+technology+content+creator;Be+Welcome!+:%29)](https://git.io/typing-svg)
-
-[![Gabriel Oliveira's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Gabriel21Oliver&bg_color=0d1117&color=67cb57&line=67cb57&point=67cb57&area=true&area_color=67cb57&hide_border=true)](https://github.com/Gabriel21Oliver)
-
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:67cb57&height=140&section=header&text=Gabriel%20Oliveira&fontColor=ffffff&fontSize=42&fontAlignY=40&desc=Supervisor%20de%20TI%20%7C%20Infraestrutura%20Microsoft%20%7C%20Seguran%C3%A7a%20da%20Informa%C3%A7%C3%A3o&descAlignY=62&descSize=15"/>
 
 <p align="center">
-    <img src="https://github-profile-trophy.vercel.app/?username=gabrieloliveira-dev&theme=matrix&bg_color=0d1117&row=2&no-bg=true&column=3&color=fff&margin-w=15&margin-h=15" />
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&color=67cb57&size=22&center=true&vCenter=true&width=750&lines=Supervisor+de+TI;Windows+Server+%7C+Active+Directory+%7C+Exchange;Microsoft+365+%7C+Redes+%7C+MikroTik+MTCNA;Segurança+da+Informação+e+Gestão+de+TI" />
 </p>
 
-<div id="toc">
-  <ul align="center" style="list-style: none">
-    <summary>
-      <h1>
-        <img src="https://camo.githubusercontent.com/d552948e7884c41fde2d32b9221d79f0df2076c7d824aaab954ca93f53d95884/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f6876524a434c467a6361737252346961377a2f67697068792e676966" width="30px"> Welcome to my profile!
-      </h1>
-    </summary>
-  </ul>
-</div>
-
-## 👤 &nbsp;About Me
-
-Turning ideas into reality through software has always been my goal. My journey began at 15 with a technical IT course, and since then I’ve been exploring web and chatbot development, enjoying every step of the learning process. Teaching and sharing knowledge is a big part of what I do today.
-
-### Quick Facts
-
-- 🎓 Currently graduated in Information Systems
-- 💻 Experienced with Node.js, Java, chatbot & web projects
-- 📺 games
-- 🚀
-
-### Connect with me
-
-<a href = "mailto:gabriel.vitor3028@gmail.com" style="text-decoration: none;"><img src="https://img.shields.io/badge/-Gmail-67cb57?style=for-the-badge&logo=gmail&logoColor=fff" target="_blank"></a>
-<a href = "https://www.instagram.com/gabriel_user.exe/" style="text-decoration: none;"><img src="https://img.shields.io/badge/-Instagram-67cb57?style=for-the-badge&logo=instagram&logoColor=fff" target="_blank"></a>
-<a href="https://www.linkedin.com/in/gabriel-oliveira-741715202/" target="_blank" style="text-decoration: none;"><img src="https://img.shields.io/badge/-LinkedIn-67cb57?style=for-the-badge&logo=linkedin&logoColor=fff" target="_blank"></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/gabrieloliveira-741715202/"><img src="https://img.shields.io/badge/LinkedIn-67cb57?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.instagram.com/gabriel_user.exe/"><img src="https://img.shields.io/badge/Instagram-67cb57?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+</p>
 
 ---
+
+## 👤 Sobre mim
+
+Profissional de TI com experiência em **infraestrutura Microsoft**, administração
+de servidores Windows, Active Directory e Exchange. Comecei no suporte N1 e
+evoluí por N2/N3, análise de infraestrutura e segurança até a **supervisão de TI**,
+onde hoje lidero a equipe, os processos e a estratégia tecnológica.
+
+Também programo para automatizar rotinas e criar ferramentas internas, e gosto de
+ensinar e compartilhar o que aprendo.
+
+```text
+$ whoami
+> Gabriel Oliveira — Supervisor de TI
+
+$ cat stack.txt
+> Windows Server · Active Directory · Exchange · Microsoft 365
+> Redes · MikroTik (MTCNA) · Segurança da Informação
+> Gestão: Kanban · KPIs (SLA, MTTR) · Projetos · Fornecedores
+```
+
+## 🎯 Em que atuo
+
+| Área | O que faço |
+|------|-----------|
+| 👥 **Gestão de TI** | Equipe com Kanban, SLA, MTTR, priorização e melhoria contínua |
+| 🖥️ **Infraestrutura** | Windows Server, AD, GPO, Exchange, Microsoft 365, alta disponibilidade |
+| 🌐 **Redes** | Monitoramento, links de internet, MikroTik e conectividade entre unidades |
+| 🔐 **Segurança** | Controle de acessos, menor privilégio, hardening, EDR, auditoria de logs |
+| 💾 **Continuidade** | Backup, testes de restauração e planos de recuperação |
+| 📊 **Projetos e custos** | Migrações, upgrades, contratos, orçamento e relatórios executivos |
+| 💻 **Automação** | Node.js, Java e aplicações web para processos internos |
+
+## 🎓 Formação e certificações
+
+- 🎓 Bacharelado em Sistemas de Informação, Centro Universitário Una (2025)
+- 📜 **MikroTik MTCNA**, 2025
+- 📚 Oracle Database e Java Fundamentals
+
+## 🛠️ Tecnologias
+
+<p>
+  <img src="https://skillicons.dev/icons?i=windows,powershell,linux,nodejs,java,js,html,css,python,git,github,supabase&theme=dark" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Active%20Directory-0078D4?style=flat-square&logo=microsoft&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Exchange-0078D4?style=flat-square&logo=microsoftexchange&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Microsoft%20365-D83B01?style=flat-square&logo=microsoft&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MikroTik-MTCNA-293239?style=flat-square&logo=mikrotik&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Kanban-67cb57?style=flat-square&logoColor=white"/>
+</p>
+
+## 📌 Projetos em destaque
+
+<p align="center">
+  <a href="https://github.com/Gabriel21Oliver/Projeto-pessoal">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Gabriel21Oliver&repo=Projeto-pessoal&theme=merko&hide_border=true" />
+  </a>
+  <a href="https://github.com/Gabriel21Oliver/Arduino-sensor">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Gabriel21Oliver&repo=Arduino-sensor&theme=merko&hide_border=true" />
+  </a>
+</p>
+
+## 📈 Estatísticas
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Gabriel21Oliver&show_icons=true&theme=merko&hide_border=true&include_all_commits=true&count_private=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabriel21Oliver&layout=compact&langs_count=6&theme=merko&hide_border=true" />
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gabriel21Oliver/Gabriel21Oliver/output/pacman-contribution-graph-dark.svg">
@@ -44,46 +87,4 @@ Turning ideas into reality through software has always been my goal. My journey 
   <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Gabriel21Oliver/Gabriel21Oliver/output/pacman-contribution-graph.svg">
 </picture>
 
----
-
-## ⭐️ &nbsp;GitHub Stats
-
-<a href="https://github.com/Gabriel21Oliver">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Gabriel21Oliver&show_icons=true&theme=merko&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabriel21Oliver&layout=compact&langs_count=6&theme=merko"/>
-</a>
-
----
-
-
-<br>
-
-<div align="center">
-    <img src="https://komarev.com/ghpvc/?username=gabrieloliveira-dev&color=67cb57" alt="Profile views" />
-</div>
-
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=67cb57&height=120&section=footer"/>
----
-
-## 📌 Featured Repositories
-
-<p align="center">
-  <a href="https://github.com/Gabriel21Oliver/Projeto-pessoal">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Gabriel21Oliver&repo=Projeto-pessoal&theme=merko" />
-  </a>
-  <a href="https://github.com/Gabriel21Oliver/Arduino-sensor">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Gabriel21Oliver&repo=Arduino-sensor&theme=merko" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Gabriel21Oliver/Aulinha-de-Python">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Gabriel21Oliver&repo=Aulinha-de-Python&theme=merko" />
-  </a>
-  <a href="https://github.com/Gabriel21Oliver/Pet-care">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Gabriel21Oliver&repo=Pet-care&theme=merko" />
-  </a>
-</p>
-
----
-
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:67cb57,100:0d1117&height=100&section=footer"/>
